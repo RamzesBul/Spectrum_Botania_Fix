@@ -5,12 +5,12 @@ import net.minecraft.core.*;
 import net.minecraft.network.chat.*;
 import net.minecraft.world.entity.item.*;
 import net.minecraft.world.item.*;
-import vazkii.botania.api.item.*;
-import vazkii.botania.api.mana.*;
-import vazkii.botania.common.handler.*;
-import vazkii.botania.common.helper.*;
-import vazkii.botania.network.clientbound.*;
-import vazkii.botania.xplat.*;
+import org.violetmoon.botania.api.item.ManaDissolvable;
+import org.violetmoon.botania.api.mana.ManaPool;
+import org.violetmoon.botania.common.handler.BotaniaSounds;
+import org.violetmoon.botania.common.helper.EntityHelper;
+import org.violetmoon.botania.network.clientbound.BlackLotusDissolveEffectPacket;
+import org.violetmoon.botania.xplat.XplatAbstractions;
 
 import java.util.*;
 
@@ -35,7 +35,7 @@ public class LeastBlackLotusItem extends Item implements ManaDissolvable {
 			XplatAbstractions.INSTANCE.sendToTracking(itemEntity, new BlackLotusDissolveEffectPacket(pos));
 		}
 		
-		itemEntity.playSound(BotaniaSounds.blackLotus, 1F, 0.5F);
+		itemEntity.playSound(BotaniaSounds.BLACK_LOTUS, 1F, 0.5F);
 	}
 
 	@Override

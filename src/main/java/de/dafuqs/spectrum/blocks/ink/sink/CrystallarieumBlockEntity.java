@@ -26,7 +26,6 @@ import net.minecraft.world.level.*;
 import net.minecraft.world.level.block.state.*;
 import net.neoforged.neoforge.fluids.capability.templates.*;
 import org.jspecify.annotations.*;
-import vazkii.botania.common.helper.*;
 
 import java.util.*;
 
