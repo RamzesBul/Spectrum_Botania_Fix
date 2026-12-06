@@ -6017,6 +6017,7 @@
   "curios.modifiers.palette": "When worn as palette:",
   "curios.modifiers.pin": "When worn as pin:",
 
+  "config.spectrum.pastel_network_ink_sync_ticks": "Pastel Network Ink Sync Ticks",
   "config.spectrum.block_flooder_fallback_block": "Block Flooder Fallback Block",
   "config.spectrum.add_item_tooltips": "Add advanced tooltips for Spawners, Signs, Skulk Shriekers and much more",
   "config.spectrum.bedrock_anvil_can_exceed_max_vanilla_enchantment_level": "Bedrock Anvil can Exceed Enchantment Max Levels",
@@ -6358,6 +6359,11 @@
   "spectrum.hover.missing_additive": "❌ Missing Additive",
   "spectrum.hover.missing_something": "⏸ Missing %s",
   "spectrum.hover.progress_percent": "▶ Progress: %s%%",
+
+  "gamerule.spectrum:dragonrotSourceConversion": "Dragonrot converts to source",
+  "gamerule.spectrum:liquidCrystalSourceConversion": "Liquid Crystal converts to source",
+  "gamerule.spectrum:midnightSolutionSourceConversion": "Midnight Solution converts to source",
+  "gamerule.spectrum:extinguishPrimordialFire": "Primordial Fire fizzles out",
 
   "______done_until_here": "TODO:",
   "advancements.spectrum.craft_energy_collector.title": "Roger That",
